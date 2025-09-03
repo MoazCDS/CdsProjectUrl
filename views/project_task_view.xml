@@ -21,14 +21,16 @@
         <button type="object" name="action_open_database_url"
                 class="btn btn-link p-0 ms-2 o_link_icon_btn"
                 title="Open database URL"
-                invisible="database_url == False">
+                invisible="database_url == False"
+                groups="cds_project_url.open_project_url">
             <i class="fa fa-globe"/>
         </button>
 
         <button type="object" name="action_open_odoo_sh_url"
                 class="btn btn-link p-0 ms-1 o_link_icon_btn"
                 title="Open Odoo.sh URL"
-                invisible="odoo_sh == False">
+                invisible="odoo_sh == False"
+                groups="cds_project_url.open_project_url">
             <i class="fa fa-cloud"/>
         </button>
     </div>

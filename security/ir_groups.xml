@@ -1,0 +1,6 @@
+<odoo>
+    <record id="open_project_url" model="res.groups">
+        <field name="name">Open Project URL</field>
+        <field name="category_id" ref="base.module_category_services_project"/>
+    </record>
+</odoo>

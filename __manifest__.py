@@ -13,6 +13,7 @@
     'version': '0.1',
     'depends': ['project'],
     'data': [
+        "security/ir_groups.xml",
         "views/project_project_view.xml",
         "views/project_task_view.xml",
     ],
