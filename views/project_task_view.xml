@@ -31,7 +31,7 @@
                 title="Open Odoo.sh URL"
                 invisible="odoo_sh == False"
                 groups="cds_project_url.open_project_url">
-            <i class="fa fa-cloud"/>
+            <img src="cds_project_url/static/imgs/Odoo_sh.png" width="17px" height="30px"/>
         </button>
     </div>
 
