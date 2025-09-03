@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+<record id="project_task_form_inherit" model="ir.ui.view">
+    <field name="name">project.task.form.inherit</field>
+    <field name="model">project.task</field>
+    <field name="inherit_id" ref="project.view_task_form2"/>
+    <field name="arch" type="xml">
+        <xpath expr="//form[contains(@class,'o_form_project_tasks')]//sheet//group/group
+            /field[@name='project_id' and @widget='project' and not(ancestor::page)]"
+            position="replace">
+
+    <label for="project_id"/>
+
+    <div class="o_row align-items-center">
+        <field name="project_id"
+            nolabel="1"
+            widget="project"
+            domain="[('active', '=', True), '|', ('company_id', '=', False), ('company_id', '=?', company_id)]"
+            class="flex-grow-1"/>
+
+        <button type="object" name="action_open_database_url"
+                class="btn btn-link p-0 ms-2 o_link_icon_btn"
+                title="Open database URL"
+                invisible="database_url == False">
+            <i class="fa fa-globe"/>
+        </button>
+
+        <button type="object" name="action_open_odoo_sh_url"
+                class="btn btn-link p-0 ms-1 o_link_icon_btn"
+                title="Open Odoo.sh URL"
+                invisible="odoo_sh == False">
+            <i class="fa fa-cloud"/>
+        </button>
+    </div>
+
+    <field name="database_url" invisible="1"/>
+    <field name="odoo_sh" invisible="1"/>
+</xpath>
+
+    </field>
+</record>
+</odoo>
